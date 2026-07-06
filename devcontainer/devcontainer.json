@@ -1,0 +1,28 @@
+{   
+"name": "Mon fichier DevContainer pour configurer vsc ou CodeSpace",   
+"build": {     
+	"dockerfile": "../DLprojetc_5_08_25_Dockerfile",     
+	"context": "..",     
+	"args": { 
+		"LOCAL_WS_BASENAME": "${localWorkspaceFolderBasename}",
+		"USER_UID": "1000", 
+		"USER_GID": "1000"           
+      }
+},
+"workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",   
+"forwardPorts": [8888, 8501],   
+"postCreateCommand": "echo 'Devcontainer successfully built and attached!'",   
+"settings": {
+	"python.defaultInterpreterPath": "/usr/local/bin/python",     
+	"terminal.integrated.shell.linux": "/bin/bash"   
+	},   
+"extensions": [
+		"ms-python.python",
+		"ms-toolsai.jupyter",     
+		"ms-python.vscode-pylance",     
+		"ms-azuretools.vscode-docker"
+		],   
+"runArgs": ["--init"],   
+"remoteUser": "vscode" 
+}
+

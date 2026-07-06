@@ -1,0 +1,16 @@
+# Dépendances python pour pouvoir rendre reproductible l'exécution du notebook etude_faisabilite_ner_clinique_sante_mentale.ipynb quelque
+# soit l'environnement de développement 
+# Ici j'ai dévellopé sur un CodeSpaces de github
+
+# La librairie transformers permet de fournir automatiquement le modèle d4data/biomedical-ner-all 
+
+transformers>=4.40
+torch>=2.0
+matplotlib>=3.7
+numpy>=1.24
+ipykernel # indispensable pour exécuter ton .ipynb dans Jupyter                    
+jupyterlab_server # souvent installé automatiquement, mais pour être safe
+datasets==2.18.0  # datasets >= 2.13.0 gère correctement la décompression automatique du format HF 
+
+# Pour exécuter le notebook dans CodeSpaces :
+jupyter>=1.0
